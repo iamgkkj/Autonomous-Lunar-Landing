@@ -3,9 +3,9 @@
 A Deep Reinforcement Learning project focused on training an autonomous spacecraft agent to safely land on a designated landing pad using the Box2D physics engine physics simulator. 
 
 ## Developer Information
-* **Name:** Akshat Garg
-* **Registration Number:** 23BCE10641
-* **Development Environment:** macOS (Apple Silicon M2 Pro/Max/Base architecture)
+* **Name:** Gopal Krishn khoth
+* **Registration Number:** 23BCE10669
+* **Development Environment:** Linux (Intel Core i5 12gen)
 
 ---
 
